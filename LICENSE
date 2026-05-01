@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Md Shahriar Shakir Sumit
+Copyright (c) 2026 InterventionWorld Authors (Anonymous)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,8 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+The InterventionWorld diagnostic dataset (the contents of any released
+`*.npz` shards and accompanying metadata files) is distributed under the
+Creative Commons Attribution 4.0 International License (CC-BY-4.0). See
+DATASHEET.md for the dataset documentation.

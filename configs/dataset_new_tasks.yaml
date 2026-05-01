@@ -1,0 +1,29 @@
+# Optional supplementary config: regenerate the four tasks added in the
+# extended benchmark (hopper_hop, finger_spin, cartpole_swingup, reacher_easy).
+# 4 tasks * 2 policies * 25 configs * 10 episodes = 2,000 episodes.
+
+dataset:
+  output_dir: data/interventionworld_extra
+  tasks:
+    - hopper_hop
+    - finger_spin
+    - cartpole_swingup
+    - reacher_easy
+  policies:
+    - random
+    - medium
+  episodes_per_config: 10
+  episode_length: 250
+  obs_size: 64
+  base_seed: 42
+  resume: true
+
+interventions:
+  - {name: friction_scale, levels: [1, 2, 3]}
+  - {name: mass_scale, levels: [1, 2, 3]}
+  - {name: gravity_scale, levels: [1, 2, 3]}
+  - {name: action_delay, levels: [1, 2, 3]}
+  - {name: image_shift, levels: [1, 2, 3]}
+  - {name: pixel_noise, levels: [1, 2, 3]}
+  - {name: occlusion_patch, levels: [1, 2, 3]}
+  - {name: frame_drop, levels: [1, 2, 3]}

@@ -1,0 +1,35 @@
+# CEM planner evaluation: reduced episode count to keep planning runtime tractable.
+
+eval:
+  n_eval_episodes: 5
+  episode_length: 250
+  obs_size: 64
+  action_repeat: 2
+  output_dir: outputs/eval
+
+baselines:
+  - name: drq_v2
+    checkpoint_dir: outputs/drq
+  - name: world_model_cem
+    checkpoint_dir: outputs/world_model
+
+tasks:
+  - cheetah_run
+  - walker_walk
+  - hopper_hop
+  - finger_spin
+  - cartpole_swingup
+  - reacher_easy
+
+seeds: [42]
+
+dataset:
+  dataset_dir: data/interventionworld
+
+diagnostics:
+  latent_rollout:
+    context_len: 10
+    horizon: 50
+    n_episodes: 5
+  correlation:
+    alpha: 0.05

@@ -1,0 +1,37 @@
+# InterventionWorld pinned dependencies.
+# Tested with Python 3.10 on Linux with CUDA 11.8.
+# Install: pip install -r requirements.txt
+
+# Core simulation
+dm_control==1.0.38
+mujoco==3.6.0
+
+# Deep learning
+torch==2.1.2
+torchvision==0.16.2
+
+# Data
+zarr==2.18.3
+numcodecs>=0.12.1
+numpy==1.26.4
+pandas>=2.1.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+
+# Config and logging
+PyYAML>=6.0
+loguru>=0.7.0
+tqdm>=4.66.0
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+Pillow>=10.0.0
+
+# RL utilities
+gymnasium>=0.29.0
+tensorboard>=2.14.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0

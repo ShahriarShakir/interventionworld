@@ -1,0 +1,26 @@
+# Debug dataset: small subset for pipeline testing.
+# 2 tasks * 2 policies * 25 configs * 10 episodes = 1,000 episodes.
+
+dataset:
+  output_dir: data/interventionworld_debug
+  tasks:
+    - cheetah_run
+    - walker_walk
+  policies:
+    - random
+    - medium
+  episodes_per_config: 10
+  episode_length: 250
+  obs_size: 64
+  base_seed: 42
+  resume: true
+
+interventions:
+  - {name: friction_scale, levels: [1, 2, 3]}
+  - {name: mass_scale, levels: [1, 2, 3]}
+  - {name: gravity_scale, levels: [1, 2, 3]}
+  - {name: action_delay, levels: [1, 2, 3]}
+  - {name: image_shift, levels: [1, 2, 3]}
+  - {name: pixel_noise, levels: [1, 2, 3]}
+  - {name: occlusion_patch, levels: [1, 2, 3]}
+  - {name: frame_drop, levels: [1, 2, 3]}

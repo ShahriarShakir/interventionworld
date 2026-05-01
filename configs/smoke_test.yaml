@@ -1,0 +1,26 @@
+# Smoke test: 1 task, 2 interventions, 2 episodes each. Runs in ~30 seconds on CPU.
+
+task:
+  domain: cheetah
+  task: run
+  obs_size: 64
+  action_repeat: 2
+  episode_length: 50
+
+dataset:
+  output_dir: outputs/smoke_test
+  tasks: [cheetah_run]
+  policies: [random]
+  episodes_per_config: 2
+  base_seed: 42
+  resume: false
+  overwrite: true
+  interventions:
+    - name: friction_scale
+      level: 2
+    - name: pixel_noise
+      level: 1
+
+eval:
+  n_eval_episodes: 2
+  seeds: [42]

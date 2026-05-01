@@ -1,0 +1,31 @@
+# RSSM world-model training: trained on clean episodes from the offline dataset.
+
+training:
+  total_steps: 100000
+  batch_size: 32
+  lr: 0.0003
+  device: cuda
+  resume: true
+  output_dir: outputs/world_model
+
+world_model:
+  stoch_dim: 32
+  deter_dim: 256
+  embed_dim: 256
+  hidden_dim: 256
+  seq_length: 50
+  kl_weight: 1.0
+  max_epochs: 100
+
+dataset:
+  dataset_dir: data/interventionworld
+
+tasks:
+  - cheetah_run
+  - walker_walk
+  - hopper_hop
+  - finger_spin
+  - cartpole_swingup
+  - reacher_easy
+
+seeds: [42]

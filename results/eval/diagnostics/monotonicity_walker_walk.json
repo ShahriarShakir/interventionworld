@@ -1,0 +1,74 @@
+{
+  "friction_scale": {
+    "monotonic": true,
+    "slopes": [
+      -0.0028273097034834443,
+      -0.001213486409273182,
+      -0.0003863504325069872
+    ],
+    "note": "strict"
+  },
+  "mass_scale": {
+    "monotonic": false,
+    "slopes": [
+      0.00200741833140727,
+      -0.0008129042480029122,
+      0.0031781404731081888
+    ],
+    "note": "violation_detected"
+  },
+  "gravity_scale": {
+    "monotonic": false,
+    "slopes": [
+      -0.0035047813452163093,
+      0.00138718397820554,
+      -0.0019266196545146379
+    ],
+    "note": "violation_detected"
+  },
+  "action_delay": {
+    "monotonic": true,
+    "slopes": [
+      -0.001781225101429732,
+      0.0015207516646184843,
+      0.0024504253529414695
+    ],
+    "note": "strict"
+  },
+  "image_shift": {
+    "monotonic": true,
+    "slopes": [
+      0.001791731180692492,
+      0.0018486973875854052,
+      0.002234394123860482
+    ],
+    "note": "strict"
+  },
+  "pixel_noise": {
+    "monotonic": false,
+    "slopes": [
+      -7.8234792757435e-05,
+      -0.0010462641401164958,
+      0.004703634520824932
+    ],
+    "note": "violation_detected"
+  },
+  "occlusion_patch": {
+    "monotonic": false,
+    "slopes": [
+      0.0030478401000903293,
+      -0.0016520517127138943,
+      0.005102378048387324
+    ],
+    "note": "violation_detected"
+  },
+  "frame_drop": {
+    "monotonic": false,
+    "slopes": [
+      -0.0008150804343343788,
+      0.0020352999216654436,
+      0.001924295849015876
+    ],
+    "note": "violation_detected"
+  }
+}

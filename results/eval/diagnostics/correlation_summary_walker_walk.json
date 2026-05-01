@@ -1,0 +1,6 @@
+{
+  "mean_pearson_r": -0.18631017047453186,
+  "mean_spearman_rho": -0.25,
+  "frac_significant_005": 0.25,
+  "n_interventions": 8
+}

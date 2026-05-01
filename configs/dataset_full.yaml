@@ -1,0 +1,36 @@
+# InterventionWorld: official 3,000-episode benchmark dataset.
+#
+# Composition (matches the paper):
+#   6 tasks * 2 behavioural policies * 25 (intervention, level) configurations
+#   * 10 episodes per configuration = 3,000 episodes (~750,000 transitions).
+# The 25 configurations per (task, policy) pair are 1 clean baseline plus
+# 8 intervention types at 3 calibrated severity levels each.
+
+dataset:
+  output_dir: data/interventionworld
+  tasks:
+    - cheetah_run
+    - walker_walk
+    - hopper_hop
+    - finger_spin
+    - cartpole_swingup
+    - reacher_easy
+  policies:
+    - random
+    - medium
+  episodes_per_config: 10
+  episode_length: 250
+  obs_size: 64
+  base_seed: 42
+  resume: true
+  overwrite: false
+
+interventions:
+  - {name: friction_scale, levels: [1, 2, 3]}
+  - {name: mass_scale, levels: [1, 2, 3]}
+  - {name: gravity_scale, levels: [1, 2, 3]}
+  - {name: action_delay, levels: [1, 2, 3]}
+  - {name: image_shift, levels: [1, 2, 3]}
+  - {name: pixel_noise, levels: [1, 2, 3]}
+  - {name: occlusion_patch, levels: [1, 2, 3]}
+  - {name: frame_drop, levels: [1, 2, 3]}
